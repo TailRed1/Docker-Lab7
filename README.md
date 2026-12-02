@@ -35,7 +35,7 @@ cd lab7
 Застосунок не потребує зовнішніх залежностей і запускається на Python 3.12 (або в контейнері `python:3.12-alpine`). Без підключеного Redis лічильник `hits` повертає `unavailable`.
 
 ```bash
-STUDENT_NAME="Іваненко Іван" STUDENT_GROUP="ІСТ-31" python3 app.py
+STUDENT_NAME="Тимков Дмитро Віталійович" STUDENT_GROUP="6.1214-пі-2" python3 app.py
 ```
 
 У другому терміналі перевірте відповідь сервісу.
